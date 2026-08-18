@@ -86,14 +86,6 @@ uploaded_file = st.sidebar.file_uploader(
 st.sidebar.header("2. Choose a model")
 selected_model_name = st.sidebar.selectbox("Model", list(MODEL_FILES.keys()))
 
-st.sidebar.markdown("---")
-st.sidebar.info(
-    "Use the `test_data.csv` provided in this repository, or upload your own "
-    "CSV with the same 30 feature columns from the Breast Cancer Wisconsin "
-    "dataset. Include a `target` column (0 = malignant, 1 = benign) to see "
-    "evaluation metrics."
-)
-
 if uploaded_file is None:
     st.info("👈 Upload a test CSV file from the sidebar to get started.")
     st.stop()
